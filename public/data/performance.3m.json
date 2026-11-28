@@ -2,11 +2,6 @@
   "range": "3M",
   "points": [
     {
-      "date": "2026-08-27",
-      "portfolio": 129.5696,
-      "benchmark": 122.4046
-    },
-    {
       "date": "2026-08-28",
       "portfolio": 128.6907,
       "benchmark": 122.1268
@@ -323,7 +318,7 @@
     },
     {
       "date": "2026-11-27",
-      "portfolio": 118.0355,
+      "portfolio": 118.0523,
       "benchmark": 115.9008
     }
   ]
