@@ -3,93 +3,108 @@
   "points": [
     {
       "date": "2026-10-29",
-      "portfolio": 130.1767,
-      "benchmark": 121.4828
+      "portfolio": 130.6518,
+      "benchmark": 122.4317
     },
     {
       "date": "2026-10-30",
-      "portfolio": 125.3589,
-      "benchmark": 119.329
+      "portfolio": 125.8249,
+      "benchmark": 120.2611
+    },
+    {
+      "date": "2026-11-02",
+      "portfolio": 123.5812,
+      "benchmark": 119.685
     },
     {
       "date": "2026-11-03",
-      "portfolio": 102.0669,
-      "benchmark": 119.0188
+      "portfolio": 124.7791,
+      "benchmark": 120.0431
     },
     {
       "date": "2026-11-04",
-      "portfolio": 97.324,
-      "benchmark": 120.9112
+      "portfolio": 123.4857,
+      "benchmark": 122.0259
+    },
+    {
+      "date": "2026-11-05",
+      "portfolio": 115.2306,
+      "benchmark": 116.6455
     },
     {
       "date": "2026-11-06",
-      "portfolio": 113.1885,
-      "benchmark": 116.1031
+      "portfolio": 117.6307,
+      "benchmark": 117.01
     },
     {
       "date": "2026-11-09",
-      "portfolio": 122.273,
-      "benchmark": 118.8506
+      "portfolio": 122.7235,
+      "benchmark": 119.7789
     },
     {
       "date": "2026-11-10",
-      "portfolio": 122.6704,
-      "benchmark": 118.1574
+      "portfolio": 123.3952,
+      "benchmark": 119.3381
     },
     {
       "date": "2026-11-11",
-      "portfolio": 102.9097,
-      "benchmark": 119.2738
+      "portfolio": 126.3963,
+      "benchmark": 120.9119
     },
     {
       "date": "2026-11-12",
-      "portfolio": 104.1153,
-      "benchmark": 119.6227
+      "portfolio": 126.0763,
+      "benchmark": 120.4839
     },
     {
       "date": "2026-11-13",
-      "portfolio": 123.3184,
-      "benchmark": 119.1159
+      "portfolio": 123.7794,
+      "benchmark": 120.0462
     },
     {
       "date": "2026-11-16",
-      "portfolio": 119.4116,
-      "benchmark": 116.8389
+      "portfolio": 119.8604,
+      "benchmark": 117.7515
     },
     {
       "date": "2026-11-17",
-      "portfolio": 118.8442,
-      "benchmark": 116.6526
+      "portfolio": 118.7242,
+      "benchmark": 116.5564
+    },
+    {
+      "date": "2026-11-18",
+      "portfolio": 119.8398,
+      "benchmark": 116.2
     },
     {
       "date": "2026-11-19",
-      "portfolio": 116.8208,
-      "benchmark": 113.0367
+      "portfolio": 117.2662,
+      "benchmark": 113.9196
     },
     {
       "date": "2026-11-20",
-      "portfolio": 109.9013,
-      "benchmark": 108.9218
+      "portfolio": 110.3672,
+      "benchmark": 109.7725
     },
     {
       "date": "2026-11-23",
-      "portfolio": 116.7582,
-      "benchmark": 114.0504
+      "portfolio": 117.2442,
+      "benchmark": 114.9412
     },
     {
       "date": "2026-11-24",
-      "portfolio": 114.8233,
-      "benchmark": 113.4962
+      "portfolio": 115.3099,
+      "benchmark": 114.3827
     },
     {
       "date": "2026-11-25",
-      "portfolio": 114.8093,
-      "benchmark": 113.1677
+      "portfolio": 115.2991,
+      "benchmark": 114.0517
     },
     {
       "date": "2026-11-27",
-      "portfolio": 117.5546,
-      "benchmark": 115.0026
+      "portfolio": 118.0523,
+      "benchmark": 115.9008
     }
   ]
 }
