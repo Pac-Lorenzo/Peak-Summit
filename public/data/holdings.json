@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "holdings": [
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "weight": 0.071341,
+      "weight": 0.071462,
       "targetWeight": 0.05,
-      "shares": 1.87918058,
+      "shares": 1.8744088,
       "price": 358.54,
-      "marketValue": 673.76
+      "marketValue": 672.05
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "weight": 0.041611,
+      "weight": 0.041788,
       "targetWeight": 0.045,
       "shares": 1.54645823,
       "price": 254.12,
@@ -22,43 +22,43 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "weight": 0.049455,
+      "weight": 0.049368,
       "targetWeight": 0.06,
-      "shares": 0.94767079,
+      "shares": 0.94202607,
       "price": 492.85,
-      "marketValue": 467.06
+      "marketValue": 464.28
     },
     {
       "ticker": "GOOGL",
       "name": "Google",
-      "weight": 0.060683,
+      "weight": 0.060865,
       "targetWeight": 0.05,
-      "shares": 2.08432307,
+      "shares": 2.08174079,
       "price": 274.96,
-      "marketValue": 573.11
+      "marketValue": 572.4
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "weight": 0.04338,
+      "weight": 0.043464,
       "targetWeight": 0.06,
-      "shares": 2.72235992,
+      "shares": 2.71615152,
       "price": 150.49,
-      "marketValue": 409.69
+      "marketValue": 408.75
     },
     {
       "ticker": "META",
       "name": "Meta",
-      "weight": 0.044726,
+      "weight": 0.0448,
       "targetWeight": 0.06,
-      "shares": 0.67159015,
+      "shares": 0.66986566,
       "price": 628.96,
-      "marketValue": 422.4
+      "marketValue": 421.32
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "weight": 0.060768,
+      "weight": 0.061025,
       "targetWeight": 0.04,
       "shares": 1.56479218,
       "price": 366.76,
@@ -67,16 +67,16 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "weight": 0.03629,
+      "weight": 0.036244,
       "targetWeight": 0.04,
-      "shares": 1.09728733,
+      "shares": 1.09127293,
       "price": 312.34,
-      "marketValue": 342.73
+      "marketValue": 340.85
     },
     {
       "ticker": "PLTR",
       "name": "Palantir",
-      "weight": 0.046188,
+      "weight": 0.046383,
       "targetWeight": 0.05,
       "shares": 2.53356972,
       "price": 172.17,
@@ -85,16 +85,16 @@
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor",
-      "weight": 0.062498,
+      "weight": 0.062273,
       "targetWeight": 0.05,
-      "shares": 1.67047883,
+      "shares": 1.65744655,
       "price": 353.34,
-      "marketValue": 590.25
+      "marketValue": 585.64
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "weight": 0.093187,
+      "weight": 0.093582,
       "targetWeight": 0.045,
       "shares": 2.07301619,
       "price": 424.54,
@@ -103,7 +103,7 @@
     {
       "ticker": "CRWV",
       "name": "Coreweave",
-      "weight": 0.015261,
+      "weight": 0.015325,
       "targetWeight": 0.045,
       "shares": 3.26441788,
       "price": 44.15,
@@ -112,7 +112,7 @@
     {
       "ticker": "ZS",
       "name": "Zscaler",
-      "weight": 0.021056,
+      "weight": 0.021145,
       "targetWeight": 0.03,
       "shares": 0.83033488,
       "price": 239.49,
@@ -121,43 +121,43 @@
     {
       "ticker": "CRM",
       "name": "Salesforce",
-      "weight": 0.021967,
+      "weight": 0.02191,
       "targetWeight": 0.035,
-      "shares": 1.04668503,
+      "shares": 1.03955716,
       "price": 198.21,
-      "marketValue": 207.46
+      "marketValue": 206.05
     },
     {
       "ticker": "GFS",
       "name": "GlobalFoundries",
-      "weight": 0.031534,
+      "weight": 0.031542,
       "targetWeight": 0.04,
-      "shares": 7.89737397,
+      "shares": 7.86627329,
       "price": 37.71,
-      "marketValue": 297.81
+      "marketValue": 296.64
     },
     {
       "ticker": "RTX",
       "name": "Raytheon",
-      "weight": 0.055111,
+      "weight": 0.054725,
       "targetWeight": 0.05,
-      "shares": 2.62234523,
+      "shares": 2.59299844,
       "price": 198.48,
-      "marketValue": 520.48
+      "marketValue": 514.66
     },
     {
       "ticker": "LMT",
       "name": "Lockheed Martin",
-      "weight": 0.03776,
+      "weight": 0.037442,
       "targetWeight": 0.03,
-      "shares": 0.58859269,
+      "shares": 0.58116989,
       "price": 605.88,
-      "marketValue": 356.62
+      "marketValue": 352.12
     },
     {
       "ticker": "BA",
       "name": "Boeing",
-      "weight": 0.011985,
+      "weight": 0.012036,
       "targetWeight": 0.02,
       "shares": 0.67679031,
       "price": 167.24,
@@ -166,52 +166,52 @@
     {
       "ticker": "NOC",
       "name": "Northrop Grumman",
-      "weight": 0.021335,
+      "weight": 0.021235,
       "targetWeight": 0.025,
-      "shares": 0.358868,
+      "shares": 0.3556779,
       "price": 561.47,
-      "marketValue": 201.49
+      "marketValue": 199.7
     },
     {
       "ticker": "GD",
       "name": "General Dynamics",
-      "weight": 0.030157,
+      "weight": 0.029868,
       "targetWeight": 0.03,
-      "shares": 0.78382906,
+      "shares": 0.77304252,
       "price": 363.36,
-      "marketValue": 284.81
+      "marketValue": 280.89
     },
     {
       "ticker": "HII",
       "name": "Huntington Ingalls Industries",
-      "weight": 0.030258,
+      "weight": 0.029973,
       "targetWeight": 0.03,
-      "shares": 0.93851772,
+      "shares": 0.92576271,
       "price": 304.48,
-      "marketValue": 285.76
+      "marketValue": 281.88
     },
     {
       "ticker": "LHX",
       "name": "L3Harris Technologies",
-      "weight": 0.021352,
+      "weight": 0.021254,
       "targetWeight": 0.025,
-      "shares": 0.75784339,
+      "shares": 0.75118628,
       "price": 266.09,
-      "marketValue": 201.65
+      "marketValue": 199.88
     },
     {
       "ticker": "LDOS",
       "name": "Leidos",
-      "weight": 0.021173,
+      "weight": 0.021067,
       "targetWeight": 0.03,
-      "shares": 1.51735974,
+      "shares": 1.50339656,
       "price": 131.78,
-      "marketValue": 199.96
+      "marketValue": 198.12
     },
     {
       "ticker": "CACI",
       "name": "CACI International",
-      "weight": 0.034624,
+      "weight": 0.034771,
       "targetWeight": 0.03,
       "shares": 0.51795582,
       "price": 631.32,
@@ -220,7 +220,7 @@
     {
       "ticker": "MRCY",
       "name": "Mercury Systems",
-      "weight": 0.036298,
+      "weight": 0.036452,
       "targetWeight": 0.03,
       "shares": 4.54890083,
       "price": 75.36,
