@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "holdings": [
     {
       "ticker": "AAPL",
       "name": "Apple",
       "weight": 0.066332,
       "targetWeight": 0.05,
-      "shares": 1.87918072,
+      "shares": 1.87918058,
       "price": 332.67,
       "marketValue": 625.15
     },
@@ -24,7 +24,7 @@
       "name": "Microsoft",
       "weight": 0.043056,
       "targetWeight": 0.06,
-      "shares": 0.94767085,
+      "shares": 0.94767079,
       "price": 428.19,
       "marketValue": 405.78
     },
@@ -33,7 +33,7 @@
       "name": "Google",
       "weight": 0.059005,
       "targetWeight": 0.05,
-      "shares": 2.08593119,
+      "shares": 2.08593103,
       "price": 266.59,
       "marketValue": 556.09
     },
@@ -42,7 +42,7 @@
       "name": "NVIDIA",
       "weight": 0.035766,
       "targetWeight": 0.06,
-      "shares": 2.72671104,
+      "shares": 2.72671081,
       "price": 123.62,
       "marketValue": 337.08
     },
@@ -51,7 +51,7 @@
       "name": "Meta",
       "weight": 0.047006,
       "targetWeight": 0.06,
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "price": 659.14,
       "marketValue": 443.01
     },
@@ -69,7 +69,7 @@
       "name": "Broadcom",
       "weight": 0.040532,
       "targetWeight": 0.04,
-      "shares": 1.09728721,
+      "shares": 1.09728744,
       "price": 348.12,
       "marketValue": 381.99
     },
@@ -123,7 +123,7 @@
       "name": "Salesforce",
       "weight": 0.018269,
       "targetWeight": 0.035,
-      "shares": 1.04668515,
+      "shares": 1.04668503,
       "price": 164.5,
       "marketValue": 172.18
     },
@@ -141,7 +141,7 @@
       "name": "Raytheon",
       "weight": 0.057077,
       "targetWeight": 0.05,
-      "shares": 2.62234497,
+      "shares": 2.62234523,
       "price": 205.13,
       "marketValue": 537.92
     },
@@ -150,7 +150,7 @@
       "name": "Lockheed Martin",
       "weight": 0.038342,
       "targetWeight": 0.03,
-      "shares": 0.59208327,
+      "shares": 0.59208323,
       "price": 610.31,
       "marketValue": 361.35
     },
@@ -168,7 +168,7 @@
       "name": "Northrop Grumman",
       "weight": 0.021972,
       "targetWeight": 0.025,
-      "shares": 0.36045371,
+      "shares": 0.36045375,
       "price": 574.49,
       "marketValue": 207.08
     },
@@ -177,7 +177,7 @@
       "name": "General Dynamics",
       "weight": 0.031012,
       "targetWeight": 0.03,
-      "shares": 0.78382906,
+      "shares": 0.78382898,
       "price": 372.88,
       "marketValue": 292.27
     },
@@ -186,7 +186,7 @@
       "name": "Huntington Ingalls Industries",
       "weight": 0.030468,
       "targetWeight": 0.03,
-      "shares": 0.93851783,
+      "shares": 0.93851766,
       "price": 305.96,
       "marketValue": 287.15
     },
@@ -195,7 +195,7 @@
       "name": "L3Harris Technologies",
       "weight": 0.021495,
       "targetWeight": 0.025,
-      "shares": 0.76137049,
+      "shares": 0.76137057,
       "price": 266.07,
       "marketValue": 202.58
     },

@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "entryDateUsed": "2025-07-28",
-  "valuationDate": "2026-12-14",
+  "valuationDate": "2026-12-15",
   "initialCapitalUsd": 8000.0,
   "aumUsd": 9424.46,
   "positions": [
     {
       "ticker": "AAPL",
-      "shares": 1.87918072,
+      "shares": 1.87918058,
       "entryPrice": 212.8587,
       "currentPrice": 332.67,
       "entryValue": 400.0,
@@ -29,7 +29,7 @@
     },
     {
       "ticker": "MSFT",
-      "shares": 0.94767085,
+      "shares": 0.94767079,
       "entryPrice": 506.505,
       "currentPrice": 428.19,
       "entryValue": 480.0,
@@ -40,7 +40,7 @@
     },
     {
       "ticker": "GOOGL",
-      "shares": 2.08593119,
+      "shares": 2.08593103,
       "entryPrice": 191.7609,
       "currentPrice": 266.59,
       "entryValue": 400.0,
@@ -51,7 +51,7 @@
     },
     {
       "ticker": "NVDA",
-      "shares": 2.72671104,
+      "shares": 2.72671081,
       "entryPrice": 176.0363,
       "currentPrice": 123.62,
       "entryValue": 480.0,
@@ -62,7 +62,7 @@
     },
     {
       "ticker": "META",
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "entryPrice": 714.1757,
       "currentPrice": 659.14,
       "entryValue": 480.0,
@@ -84,8 +84,8 @@
     },
     {
       "ticker": "AVGO",
-      "shares": 1.09728721,
-      "entryPrice": 291.6283,
+      "shares": 1.09728744,
+      "entryPrice": 291.6282,
       "currentPrice": 348.12,
       "entryValue": 320.0,
       "marketValue": 381.99,
@@ -150,7 +150,7 @@
     },
     {
       "ticker": "CRM",
-      "shares": 1.04668515,
+      "shares": 1.04668503,
       "entryPrice": 267.5112,
       "currentPrice": 164.5,
       "entryValue": 280.0,
@@ -172,7 +172,7 @@
     },
     {
       "ticker": "RTX",
-      "shares": 2.62234497,
+      "shares": 2.62234523,
       "entryPrice": 152.5352,
       "currentPrice": 205.13,
       "entryValue": 400.0,
@@ -183,7 +183,7 @@
     },
     {
       "ticker": "LMT",
-      "shares": 0.59208327,
+      "shares": 0.59208323,
       "entryPrice": 405.3484,
       "currentPrice": 610.31,
       "entryValue": 240.0,
@@ -205,8 +205,8 @@
     },
     {
       "ticker": "NOC",
-      "shares": 0.36045371,
-      "entryPrice": 554.8563,
+      "shares": 0.36045375,
+      "entryPrice": 554.8562,
       "currentPrice": 574.49,
       "entryValue": 200.0,
       "marketValue": 207.08,
@@ -216,7 +216,7 @@
     },
     {
       "ticker": "GD",
-      "shares": 0.78382906,
+      "shares": 0.78382898,
       "entryPrice": 306.1892,
       "currentPrice": 372.88,
       "entryValue": 240.0,
@@ -227,7 +227,7 @@
     },
     {
       "ticker": "HII",
-      "shares": 0.93851783,
+      "shares": 0.93851766,
       "entryPrice": 255.7224,
       "currentPrice": 305.96,
       "entryValue": 240.0,
@@ -238,7 +238,7 @@
     },
     {
       "ticker": "LHX",
-      "shares": 0.76137049,
+      "shares": 0.76137057,
       "entryPrice": 262.6842,
       "currentPrice": 266.07,
       "entryValue": 200.0,
