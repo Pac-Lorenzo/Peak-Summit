@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "holdings": [
     {
       "ticker": "AAPL",
       "name": "Apple",
       "weight": 0.062559,
       "targetWeight": 0.05,
-      "shares": 1.87918058,
+      "shares": 1.87918085,
       "price": 337.76,
       "marketValue": 634.71
     },
@@ -24,7 +24,7 @@
       "name": "Microsoft",
       "weight": 0.042233,
       "targetWeight": 0.06,
-      "shares": 0.94767079,
+      "shares": 0.94767074,
       "price": 452.15,
       "marketValue": 428.49
     },
@@ -51,7 +51,7 @@
       "name": "Meta",
       "weight": 0.047196,
       "targetWeight": 0.06,
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "price": 712.46,
       "marketValue": 478.85
     },
@@ -132,7 +132,7 @@
       "name": "GlobalFoundries",
       "weight": 0.031229,
       "targetWeight": 0.04,
-      "shares": 7.89737397,
+      "shares": 7.89737322,
       "price": 40.12,
       "marketValue": 316.84
     },
@@ -141,7 +141,7 @@
       "name": "Raytheon",
       "weight": 0.052132,
       "targetWeight": 0.05,
-      "shares": 2.6223455,
+      "shares": 2.62234523,
       "price": 201.7,
       "marketValue": 528.93
     },
@@ -150,7 +150,7 @@
       "name": "Lockheed Martin",
       "weight": 0.035082,
       "targetWeight": 0.03,
-      "shares": 0.59208318,
+      "shares": 0.59208327,
       "price": 601.16,
       "marketValue": 355.94
     },
@@ -168,7 +168,7 @@
       "name": "Northrop Grumman",
       "weight": 0.019919,
       "targetWeight": 0.025,
-      "shares": 0.36045375,
+      "shares": 0.36045371,
       "price": 560.67,
       "marketValue": 202.1
     },
@@ -177,7 +177,7 @@
       "name": "General Dynamics",
       "weight": 0.028385,
       "targetWeight": 0.03,
-      "shares": 0.78382906,
+      "shares": 0.78382898,
       "price": 367.42,
       "marketValue": 287.99
     },
@@ -186,7 +186,7 @@
       "name": "Huntington Ingalls Industries",
       "weight": 0.028537,
       "targetWeight": 0.03,
-      "shares": 0.93851783,
+      "shares": 0.93851777,
       "price": 308.5,
       "marketValue": 289.53
     },
@@ -195,7 +195,7 @@
       "name": "L3Harris Technologies",
       "weight": 0.019812,
       "targetWeight": 0.025,
-      "shares": 0.76137057,
+      "shares": 0.76137049,
       "price": 264.01,
       "marketValue": 201.01
     },

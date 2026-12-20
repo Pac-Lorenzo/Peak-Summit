@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "entryDateUsed": "2025-07-28",
   "valuationDate": "2026-12-18",
   "initialCapitalUsd": 8000.0,
@@ -7,7 +7,7 @@
   "positions": [
     {
       "ticker": "AAPL",
-      "shares": 1.87918058,
+      "shares": 1.87918085,
       "entryPrice": 212.8587,
       "currentPrice": 337.76,
       "entryValue": 400.0,
@@ -29,7 +29,7 @@
     },
     {
       "ticker": "MSFT",
-      "shares": 0.94767079,
+      "shares": 0.94767074,
       "entryPrice": 506.505,
       "currentPrice": 452.15,
       "entryValue": 480.0,
@@ -62,7 +62,7 @@
     },
     {
       "ticker": "META",
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "entryPrice": 714.1757,
       "currentPrice": 712.46,
       "entryValue": 480.0,
@@ -161,7 +161,7 @@
     },
     {
       "ticker": "GFS",
-      "shares": 7.89737397,
+      "shares": 7.89737322,
       "entryPrice": 40.5198,
       "currentPrice": 40.12,
       "entryValue": 320.0,
@@ -172,7 +172,7 @@
     },
     {
       "ticker": "RTX",
-      "shares": 2.6223455,
+      "shares": 2.62234523,
       "entryPrice": 152.5352,
       "currentPrice": 201.7,
       "entryValue": 400.0,
@@ -183,7 +183,7 @@
     },
     {
       "ticker": "LMT",
-      "shares": 0.59208318,
+      "shares": 0.59208327,
       "entryPrice": 405.3484,
       "currentPrice": 601.16,
       "entryValue": 240.0,
@@ -205,8 +205,8 @@
     },
     {
       "ticker": "NOC",
-      "shares": 0.36045375,
-      "entryPrice": 554.8562,
+      "shares": 0.36045371,
+      "entryPrice": 554.8563,
       "currentPrice": 560.67,
       "entryValue": 200.0,
       "marketValue": 202.1,
@@ -216,7 +216,7 @@
     },
     {
       "ticker": "GD",
-      "shares": 0.78382906,
+      "shares": 0.78382898,
       "entryPrice": 306.1892,
       "currentPrice": 367.42,
       "entryValue": 240.0,
@@ -227,7 +227,7 @@
     },
     {
       "ticker": "HII",
-      "shares": 0.93851783,
+      "shares": 0.93851777,
       "entryPrice": 255.7224,
       "currentPrice": 308.5,
       "entryValue": 240.0,
@@ -238,7 +238,7 @@
     },
     {
       "ticker": "LHX",
-      "shares": 0.76137057,
+      "shares": 0.76137049,
       "entryPrice": 262.6842,
       "currentPrice": 264.01,
       "entryValue": 200.0,

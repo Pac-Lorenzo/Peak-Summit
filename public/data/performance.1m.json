@@ -2,11 +2,6 @@
   "range": "1M",
   "points": [
     {
-      "date": "2026-11-18",
-      "portfolio": 119.8398,
-      "benchmark": 116.2
-    },
-    {
       "date": "2026-11-19",
       "portfolio": 117.2662,
       "benchmark": 113.9196
@@ -99,12 +94,12 @@
     {
       "date": "2026-12-16",
       "portfolio": 118.854,
-      "benchmark": 110.7815
+      "benchmark": 110.7814
     },
     {
       "date": "2026-12-17",
       "portfolio": 124.0057,
-      "benchmark": 114.44
+      "benchmark": 114.4399
     },
     {
       "date": "2026-12-18",
