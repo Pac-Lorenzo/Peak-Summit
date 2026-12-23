@@ -74,7 +74,7 @@
     {
       "date": "2026-12-14",
       "portfolio": 117.8057,
-      "benchmark": 110.9852
+      "benchmark": 110.9851
     },
     {
       "date": "2026-12-15",
@@ -102,9 +102,9 @@
       "benchmark": 116.7832
     },
     {
-      "date": "2026-12-22",
-      "portfolio": 125.8312,
-      "benchmark": 115.7375
+      "date": "2026-12-23",
+      "portfolio": 126.8353,
+      "benchmark": 116.582
     }
   ]
 }

@@ -2,11 +2,6 @@
   "range": "3M",
   "points": [
     {
-      "date": "2026-09-21",
-      "portfolio": 133.6558,
-      "benchmark": 123.0905
-    },
-    {
       "date": "2026-09-22",
       "portfolio": 133.0979,
       "benchmark": 123.0714
@@ -49,7 +44,7 @@
     {
       "date": "2026-10-02",
       "portfolio": 133.7589,
-      "benchmark": 122.4763
+      "benchmark": 122.4762
     },
     {
       "date": "2026-10-05",
@@ -109,7 +104,7 @@
     {
       "date": "2026-10-20",
       "portfolio": 127.9041,
-      "benchmark": 122.3824
+      "benchmark": 122.3823
     },
     {
       "date": "2026-10-21",
@@ -189,7 +184,7 @@
     {
       "date": "2026-11-11",
       "portfolio": 126.3963,
-      "benchmark": 120.912
+      "benchmark": 120.9119
     },
     {
       "date": "2026-11-12",
@@ -204,12 +199,12 @@
     {
       "date": "2026-11-16",
       "portfolio": 119.8604,
-      "benchmark": 117.7516
+      "benchmark": 117.7515
     },
     {
       "date": "2026-11-17",
       "portfolio": 118.7242,
-      "benchmark": 116.5565
+      "benchmark": 116.5564
     },
     {
       "date": "2026-11-18",
@@ -299,7 +294,7 @@
     {
       "date": "2026-12-14",
       "portfolio": 117.8057,
-      "benchmark": 110.9852
+      "benchmark": 110.9851
     },
     {
       "date": "2026-12-15",
@@ -327,9 +322,9 @@
       "benchmark": 116.7832
     },
     {
-      "date": "2026-12-22",
-      "portfolio": 125.8312,
-      "benchmark": 115.7375
+      "date": "2026-12-23",
+      "portfolio": 126.8353,
+      "benchmark": 116.582
     }
   ]
 }
