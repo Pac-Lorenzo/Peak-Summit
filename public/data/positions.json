@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "entryDateUsed": "2025-07-28",
   "valuationDate": "2026-12-24",
   "initialCapitalUsd": 8000.0,
@@ -40,7 +40,7 @@
     },
     {
       "ticker": "GOOGL",
-      "shares": 2.08593086,
+      "shares": 2.08593119,
       "entryPrice": 191.7609,
       "currentPrice": 292.91,
       "entryValue": 400.0,
@@ -51,8 +51,8 @@
     },
     {
       "ticker": "NVDA",
-      "shares": 2.72671104,
-      "entryPrice": 176.0363,
+      "shares": 2.72671128,
+      "entryPrice": 176.0362,
       "currentPrice": 141.83,
       "entryValue": 480.0,
       "marketValue": 386.73,
@@ -62,7 +62,7 @@
     },
     {
       "ticker": "META",
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "entryPrice": 714.1757,
       "currentPrice": 736.89,
       "entryValue": 480.0,
@@ -106,7 +106,7 @@
     },
     {
       "ticker": "TSM",
-      "shares": 1.67568108,
+      "shares": 1.67568118,
       "entryPrice": 238.7089,
       "currentPrice": 348.11,
       "entryValue": 400.0,
@@ -172,7 +172,7 @@
     },
     {
       "ticker": "RTX",
-      "shares": 2.6223455,
+      "shares": 2.62234523,
       "entryPrice": 152.5352,
       "currentPrice": 211.38,
       "entryValue": 400.0,
@@ -183,7 +183,7 @@
     },
     {
       "ticker": "LMT",
-      "shares": 0.59208323,
+      "shares": 0.59208332,
       "entryPrice": 405.3484,
       "currentPrice": 624.79,
       "entryValue": 240.0,
@@ -205,8 +205,8 @@
     },
     {
       "ticker": "NOC",
-      "shares": 0.36045375,
-      "entryPrice": 554.8562,
+      "shares": 0.36045371,
+      "entryPrice": 554.8563,
       "currentPrice": 582.24,
       "entryValue": 200.0,
       "marketValue": 209.87,
@@ -227,7 +227,7 @@
     },
     {
       "ticker": "HII",
-      "shares": 0.93851772,
+      "shares": 0.93851766,
       "entryPrice": 255.7224,
       "currentPrice": 322.18,
       "entryValue": 240.0,
@@ -238,8 +238,8 @@
     },
     {
       "ticker": "LHX",
-      "shares": 0.76137057,
-      "entryPrice": 262.6842,
+      "shares": 0.76137066,
+      "entryPrice": 262.6841,
       "currentPrice": 274.75,
       "entryValue": 200.0,
       "marketValue": 209.19,
@@ -249,7 +249,7 @@
     },
     {
       "ticker": "LDOS",
-      "shares": 1.52225039,
+      "shares": 1.52225024,
       "entryPrice": 157.6613,
       "currentPrice": 139.63,
       "entryValue": 240.0,

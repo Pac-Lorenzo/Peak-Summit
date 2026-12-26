@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "holdings": [
     {
       "ticker": "AAPL",
@@ -33,7 +33,7 @@
       "name": "Google",
       "weight": 0.05957,
       "targetWeight": 0.05,
-      "shares": 2.08593086,
+      "shares": 2.08593119,
       "price": 292.91,
       "marketValue": 610.99
     },
@@ -42,7 +42,7 @@
       "name": "NVIDIA",
       "weight": 0.037705,
       "targetWeight": 0.06,
-      "shares": 2.72671104,
+      "shares": 2.72671128,
       "price": 141.83,
       "marketValue": 386.73
     },
@@ -51,7 +51,7 @@
       "name": "Meta",
       "weight": 0.048287,
       "targetWeight": 0.06,
-      "shares": 0.67210356,
+      "shares": 0.6721035,
       "price": 736.89,
       "marketValue": 495.27
     },
@@ -87,7 +87,7 @@
       "name": "Taiwan Semiconductor",
       "weight": 0.056872,
       "targetWeight": 0.05,
-      "shares": 1.67568108,
+      "shares": 1.67568118,
       "price": 348.11,
       "marketValue": 583.32
     },
@@ -141,7 +141,7 @@
       "name": "Raytheon",
       "weight": 0.054044,
       "targetWeight": 0.05,
-      "shares": 2.6223455,
+      "shares": 2.62234523,
       "price": 211.38,
       "marketValue": 554.31
     },
@@ -150,7 +150,7 @@
       "name": "Lockheed Martin",
       "weight": 0.036067,
       "targetWeight": 0.03,
-      "shares": 0.59208323,
+      "shares": 0.59208332,
       "price": 624.79,
       "marketValue": 369.93
     },
@@ -168,7 +168,7 @@
       "name": "Northrop Grumman",
       "weight": 0.020462,
       "targetWeight": 0.025,
-      "shares": 0.36045375,
+      "shares": 0.36045371,
       "price": 582.24,
       "marketValue": 209.87
     },
@@ -186,7 +186,7 @@
       "name": "Huntington Ingalls Industries",
       "weight": 0.029481,
       "targetWeight": 0.03,
-      "shares": 0.93851772,
+      "shares": 0.93851766,
       "price": 322.18,
       "marketValue": 302.37
     },
@@ -195,7 +195,7 @@
       "name": "L3Harris Technologies",
       "weight": 0.020395,
       "targetWeight": 0.025,
-      "shares": 0.76137057,
+      "shares": 0.76137066,
       "price": 274.75,
       "marketValue": 209.19
     },
@@ -204,7 +204,7 @@
       "name": "Leidos",
       "weight": 0.020723,
       "targetWeight": 0.03,
-      "shares": 1.52225039,
+      "shares": 1.52225024,
       "price": 139.63,
       "marketValue": 212.55
     },
