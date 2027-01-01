@@ -3,18 +3,18 @@
   "entryDateUsed": "2025-07-28",
   "valuationDate": "2026-12-31",
   "initialCapitalUsd": 8000.0,
-  "aumUsd": 9690.34,
+  "aumUsd": 10107.25,
   "positions": [
     {
       "ticker": "AAPL",
-      "shares": 1.8744088,
-      "entryPrice": 213.4006,
+      "shares": 1.87918058,
+      "entryPrice": 212.8587,
       "currentPrice": 337.33,
       "entryValue": 400.0,
-      "marketValue": 632.29,
-      "currentWeight": NaN,
-      "pnlUsd": 232.29,
-      "returnPct": 58.074
+      "marketValue": 633.9,
+      "currentWeight": 0.062718,
+      "pnlUsd": 233.9,
+      "returnPct": 58.476
     },
     {
       "ticker": "AMZN",
@@ -23,53 +23,53 @@
       "currentPrice": 270.02,
       "entryValue": 360.0,
       "marketValue": 417.57,
-      "currentWeight": NaN,
+      "currentWeight": 0.041314,
       "pnlUsd": 57.57,
       "returnPct": 15.993
     },
     {
       "ticker": "MSFT",
-      "shares": 0.94202607,
-      "entryPrice": 509.54,
+      "shares": 0.94767079,
+      "entryPrice": 506.505,
       "currentPrice": 457.31,
       "entryValue": 480.0,
-      "marketValue": 430.8,
-      "currentWeight": NaN,
-      "pnlUsd": -49.2,
-      "returnPct": -10.25
+      "marketValue": 433.38,
+      "currentWeight": 0.042878,
+      "pnlUsd": -46.62,
+      "returnPct": -9.713
     },
     {
       "ticker": "GOOGL",
-      "shares": 2.08174079,
-      "entryPrice": 192.1469,
+      "shares": 2.08593103,
+      "entryPrice": 191.7609,
       "currentPrice": 281.25,
       "entryValue": 400.0,
-      "marketValue": 585.49,
-      "currentWeight": NaN,
-      "pnlUsd": 185.49,
-      "returnPct": 46.372
+      "marketValue": 586.67,
+      "currentWeight": 0.058044,
+      "pnlUsd": 186.67,
+      "returnPct": 46.667
     },
     {
       "ticker": "NVDA",
-      "shares": 2.71615152,
-      "entryPrice": 176.7206,
-      "currentPrice": NaN,
+      "shares": 2.72671104,
+      "entryPrice": 176.0363,
+      "currentPrice": 134.85,
       "entryValue": 480.0,
-      "marketValue": NaN,
-      "currentWeight": NaN,
-      "pnlUsd": NaN,
-      "returnPct": NaN
+      "marketValue": 367.7,
+      "currentWeight": 0.03638,
+      "pnlUsd": -112.3,
+      "returnPct": -23.396
     },
     {
       "ticker": "META",
-      "shares": 0.66986566,
-      "entryPrice": 716.5616,
+      "shares": 0.67210356,
+      "entryPrice": 714.1757,
       "currentPrice": 703.13,
       "entryValue": 480.0,
-      "marketValue": 471.0,
-      "currentWeight": NaN,
-      "pnlUsd": -9.0,
-      "returnPct": -1.874
+      "marketValue": 472.58,
+      "currentWeight": 0.046756,
+      "pnlUsd": -7.42,
+      "returnPct": -1.547
     },
     {
       "ticker": "PANW",
@@ -78,20 +78,20 @@
       "currentPrice": 514.17,
       "entryValue": 320.0,
       "marketValue": 804.57,
-      "currentWeight": NaN,
+      "currentWeight": 0.079603,
       "pnlUsd": 484.57,
       "returnPct": 151.428
     },
     {
       "ticker": "AVGO",
-      "shares": 1.09127293,
-      "entryPrice": 293.2355,
+      "shares": 1.09931131,
+      "entryPrice": 291.0913,
       "currentPrice": 386.85,
       "entryValue": 320.0,
-      "marketValue": 422.16,
-      "currentWeight": NaN,
-      "pnlUsd": 102.16,
-      "returnPct": 31.925
+      "marketValue": 425.27,
+      "currentWeight": 0.042076,
+      "pnlUsd": 105.27,
+      "returnPct": 32.896
     },
     {
       "ticker": "PLTR",
@@ -100,20 +100,20 @@
       "currentPrice": 210.54,
       "entryValue": 400.0,
       "marketValue": 533.42,
-      "currentWeight": NaN,
+      "currentWeight": 0.052776,
       "pnlUsd": 133.42,
       "returnPct": 33.354
     },
     {
       "ticker": "TSM",
-      "shares": 1.65744655,
-      "entryPrice": 241.3351,
+      "shares": 1.67568108,
+      "entryPrice": 238.7089,
       "currentPrice": 339.09,
       "entryValue": 400.0,
-      "marketValue": 562.02,
-      "currentWeight": NaN,
-      "pnlUsd": 162.02,
-      "returnPct": 40.506
+      "marketValue": 568.21,
+      "currentWeight": 0.056218,
+      "pnlUsd": 168.21,
+      "returnPct": 42.052
     },
     {
       "ticker": "AMD",
@@ -122,7 +122,7 @@
       "currentPrice": 466.37,
       "entryValue": 360.0,
       "marketValue": 966.79,
-      "currentWeight": NaN,
+      "currentWeight": 0.095653,
       "pnlUsd": 606.79,
       "returnPct": 168.553
     },
@@ -133,7 +133,7 @@
       "currentPrice": 51.57,
       "entryValue": 360.0,
       "marketValue": 168.35,
-      "currentWeight": NaN,
+      "currentWeight": 0.016656,
       "pnlUsd": -191.65,
       "returnPct": -53.237
     },
@@ -144,53 +144,53 @@
       "currentPrice": 301.12,
       "entryValue": 240.0,
       "marketValue": 250.03,
-      "currentWeight": NaN,
+      "currentWeight": 0.024738,
       "pnlUsd": 10.03,
       "returnPct": 4.179
     },
     {
       "ticker": "CRM",
-      "shares": 1.03955716,
-      "entryPrice": 269.3455,
+      "shares": 1.04963103,
+      "entryPrice": 266.7604,
       "currentPrice": 152.53,
       "entryValue": 280.0,
-      "marketValue": 158.56,
-      "currentWeight": NaN,
-      "pnlUsd": -121.44,
-      "returnPct": -43.37
+      "marketValue": 160.1,
+      "currentWeight": 0.01584,
+      "pnlUsd": -119.9,
+      "returnPct": -42.821
     },
     {
       "ticker": "GFS",
-      "shares": 7.86627329,
-      "entryPrice": 40.68,
+      "shares": 7.92143877,
+      "entryPrice": 40.3967,
       "currentPrice": 37.54,
       "entryValue": 320.0,
-      "marketValue": 295.3,
-      "currentWeight": NaN,
-      "pnlUsd": -24.7,
-      "returnPct": -7.719
+      "marketValue": 297.37,
+      "currentWeight": 0.029422,
+      "pnlUsd": -22.63,
+      "returnPct": -7.072
     },
     {
       "ticker": "RTX",
-      "shares": 2.59299844,
-      "entryPrice": 154.2616,
+      "shares": 2.62234523,
+      "entryPrice": 152.5352,
       "currentPrice": 207.66,
       "entryValue": 400.0,
-      "marketValue": 538.46,
-      "currentWeight": NaN,
-      "pnlUsd": 138.46,
-      "returnPct": 34.616
+      "marketValue": 544.56,
+      "currentWeight": 0.053878,
+      "pnlUsd": 144.56,
+      "returnPct": 36.139
     },
     {
       "ticker": "LMT",
-      "shares": 0.58116989,
-      "entryPrice": 412.9601,
+      "shares": 0.59208327,
+      "entryPrice": 405.3484,
       "currentPrice": 628.87,
       "entryValue": 240.0,
-      "marketValue": 365.48,
-      "currentWeight": NaN,
-      "pnlUsd": 125.48,
-      "returnPct": 52.283
+      "marketValue": 372.34,
+      "currentWeight": 0.036839,
+      "pnlUsd": 132.34,
+      "returnPct": 55.143
     },
     {
       "ticker": "BA",
@@ -199,64 +199,64 @@
       "currentPrice": 158.98,
       "entryValue": 160.0,
       "marketValue": 107.6,
-      "currentWeight": NaN,
+      "currentWeight": 0.010645,
       "pnlUsd": -52.4,
       "returnPct": -32.752
     },
     {
       "ticker": "NOC",
-      "shares": 0.3556779,
-      "entryPrice": 562.3065,
+      "shares": 0.36045375,
+      "entryPrice": 554.8562,
       "currentPrice": 586.22,
       "entryValue": 200.0,
-      "marketValue": 208.51,
-      "currentWeight": NaN,
-      "pnlUsd": 8.51,
-      "returnPct": 4.253
+      "marketValue": 211.31,
+      "currentWeight": 0.020906,
+      "pnlUsd": 11.31,
+      "returnPct": 5.653
     },
     {
       "ticker": "GD",
-      "shares": 0.77304252,
-      "entryPrice": 310.4616,
+      "shares": 0.78382898,
+      "entryPrice": 306.1892,
       "currentPrice": 380.81,
       "entryValue": 240.0,
-      "marketValue": 294.38,
-      "currentWeight": NaN,
-      "pnlUsd": 54.38,
-      "returnPct": 22.659
+      "marketValue": 298.49,
+      "currentWeight": 0.029532,
+      "pnlUsd": 58.49,
+      "returnPct": 24.371
     },
     {
       "ticker": "HII",
-      "shares": 0.92576271,
-      "entryPrice": 259.2457,
+      "shares": 0.93851783,
+      "entryPrice": 255.7224,
       "currentPrice": 319.66,
       "entryValue": 240.0,
-      "marketValue": 295.93,
-      "currentWeight": NaN,
-      "pnlUsd": 55.93,
-      "returnPct": 23.304
+      "marketValue": 300.01,
+      "currentWeight": 0.029682,
+      "pnlUsd": 60.01,
+      "returnPct": 25.003
     },
     {
       "ticker": "LHX",
-      "shares": 0.75118628,
-      "entryPrice": 266.2455,
+      "shares": 0.76137057,
+      "entryPrice": 262.6842,
       "currentPrice": 273.5,
       "entryValue": 200.0,
-      "marketValue": 205.45,
-      "currentWeight": NaN,
-      "pnlUsd": 5.45,
-      "returnPct": 2.725
+      "marketValue": 208.23,
+      "currentWeight": 0.020603,
+      "pnlUsd": 8.23,
+      "returnPct": 4.117
     },
     {
       "ticker": "LDOS",
-      "shares": 1.50339656,
-      "entryPrice": 159.6385,
+      "shares": 1.52225039,
+      "entryPrice": 157.6613,
       "currentPrice": 140.02,
       "entryValue": 240.0,
-      "marketValue": 210.51,
-      "currentWeight": NaN,
-      "pnlUsd": -29.49,
-      "returnPct": -12.289
+      "marketValue": 213.15,
+      "currentWeight": 0.021088,
+      "pnlUsd": -26.85,
+      "returnPct": -11.189
     },
     {
       "ticker": "CACI",
@@ -265,7 +265,7 @@
       "currentPrice": 719.45,
       "entryValue": 240.0,
       "marketValue": 372.64,
-      "currentWeight": NaN,
+      "currentWeight": 0.036869,
       "pnlUsd": 132.64,
       "returnPct": 55.268
     },
@@ -276,7 +276,7 @@
       "currentPrice": 86.4,
       "entryValue": 240.0,
       "marketValue": 393.03,
-      "currentWeight": NaN,
+      "currentWeight": 0.038885,
       "pnlUsd": 153.03,
       "returnPct": 63.76
     }
